@@ -9,6 +9,8 @@ public import Batteries.Data.Char.Basic
 meta import UnicodeBasic
 meta import Batteries.Data.Char.Basic
 
+set_option trustEvalAsAxioms true
+
 public section
 
 namespace Unicode
