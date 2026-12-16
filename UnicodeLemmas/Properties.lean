@@ -48,7 +48,7 @@ theorem isAlphabetic_of_isUppercase {c : Char} (h : isUppercase c) : isAlphabeti
 
 theorem isNoncharacterCodePoint_iff {c : Char} : isNoncharacterCodePoint c ↔
     c.val &&& 0xFFFE = 0xFFFE ∨ 0xFDD0 ≤ c.val ∧ c.val ≤ 0xFDEF := by
-  have := c.valid
+  have := c.isValidChar_val
   simp only [isNoncharacterCodePoint, lookupNoncharacterCodePoint, Bool.or_eq_true,
     Bool.and_eq_true, decide_eq_true_eq, beq_iff_eq]
   grind

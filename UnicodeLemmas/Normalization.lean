@@ -512,7 +512,7 @@ private theorem scan_loop {f : NormalizationForm} (hf : IsDecomposed f) {s : Str
           · exact hs
         exact scan_loop hf (p.next h) _ _ hp' hg' hl' hs'
 termination_by p.remainingBytes
-decreasing_by grind [String.Slice.Pos.lt_iff_remainingBytes_lt, String.Slice.Pos.lt_next]
+decreasing_by exact (String.Slice.Pos.lt_iff_remainingBytes_lt _ _).1 String.Slice.Pos.lt_next
 
 private theorem scan_spec {f : NormalizationForm} (hf : IsDecomposed f) (s : String.Slice) :
     ((scan f s).1 = .yes ↔ Good f s.copy.toList) ∧ ((scan f s).1 ≠ .yes → SafeAt f (scan f s).2) ∧
