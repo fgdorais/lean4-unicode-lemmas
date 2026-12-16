@@ -10,8 +10,6 @@ public import Batteries.Data.List.Lemmas
 meta import UnicodeExtra.Normalization
 meta import Batteries.Data.Char.Basic
 
-set_option trustEvalAsAxioms true
-
 public section
 
 namespace Unicode
