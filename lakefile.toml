@@ -5,8 +5,6 @@ defaultTargets = ["UnicodeLemmas"]
 
 [[lean_lib]]
 name = "UnicodeLemmas"
-# Nightly-only option; main keeps its own lakefile.toml on toolchain updates.
-leanOptions = { trustEvalAsAxioms = true }
 
 [[require]]
 name = "batteries"
