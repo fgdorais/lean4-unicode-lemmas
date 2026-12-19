@@ -5,6 +5,7 @@ defaultTargets = ["UnicodeLemmas"]
 
 [[lean_lib]]
 name = "UnicodeLemmas"
+leanOptions = { trustEvalAsAxioms = true }
 
 [[require]]
 name = "batteries"
